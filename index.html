@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pla de Sostenibilitat FP - Informàtica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .card { transition: transform 0.3s ease; }
+        .card:hover { transform: translateY(-5px); }
+        .asg-pill { padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase; }
+        .env { background-color: #dcfce7; color: #166534; }
+        .soc { background-color: #dbeafe; color: #1e40af; }
+        .gov { background-color: #fef3c7; color: #92400e; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <header class="max-w-5xl mx-auto mb-10 text-center">
+        <h1 class="text-4xl font-extrabold text-slate-800 mb-2">Pla de Sostenibilitat FP</h1>
+        <p class="text-xl text-indigo-600 font-semibold">Família d'Informàtica i Comunicacions</p>
+        <div class="h-1 w-24 bg-indigo-500 mx-auto mt-4 rounded-full"></div>
+    </header>
+
+    <main class="max-w-5xl mx-auto space-y-12">
+        
+        <!-- SECCIÓ 2.1: ANÀLISI ASG -->
+        <section>
+            <div class="flex items-center mb-6">
+                <div class="bg-indigo-600 text-white p-2 rounded-lg mr-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                </div>
+                <h2 class="text-2xl font-bold text-slate-800">2.1 Identificació Factors ASG</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-green-500 card">
+                    <span class="asg-pill env">Ambiental (A)</span>
+                    <h3 class="font-bold mt-4 mb-2">Impacte Directe</h3>
+                    <ul class="text-sm text-slate-600 space-y-2">
+                        <li>• Consum energètic de CPDs i equips.</li>
+                        <li>• Gestió de residus electrònics (RAEE).</li>
+                        <li>• Obsolescència programada del maquinari.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-blue-500 card">
+                    <span class="asg-pill soc">Social (S)</span>
+                    <h3 class="font-bold mt-4 mb-2">Factor Humà</h3>
+                    <ul class="text-sm text-slate-600 space-y-2">
+                        <li>• Bretxa digital i accessibilitat.</li>
+                        <li>• Privacitat i protecció de dades (Ètica).</li>
+                        <li>• Inclusió de gènere al sector TIC.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-amber-500 card">
+                    <span class="asg-pill gov">Governança (G)</span>
+                    <h3 class="font-bold mt-4 mb-2">Estructura i Ètica</h3>
+                    <ul class="text-sm text-slate-600 space-y-2">
+                        <li>• Compra pública verda (proveïdors TIC).</li>
+                        <li>• Transparència en algorismes d'IA.</li>
+                        <li>• Seguretat de la informació (ISO 27001).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CRÍTICA I BONES PRÀCTIQUES -->
+        <section class="bg-slate-800 text-white p-8 rounded-2xl shadow-xl">
+            <h2 class="text-2xl font-bold mb-6 flex items-center">
+                <span class="mr-3">📢</span> Crítica i Noves Propostes
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-indigo-300 font-bold mb-3 uppercase tracking-wider text-sm">Crítica del Pla Actual</h3>
+                    <div class="space-y-4">
+                        <div class="bg-slate-700/50 p-4 rounded-lg border-l-4 border-green-400">
+                            <p class="font-semibold text-green-400">Positiva</p>
+                            <p class="text-sm">El pla emfasitza correctament la circularitat del maquinari i la reducció d'energia en CPDs.</p>
+                        </div>
+                        <div class="bg-slate-700/50 p-4 rounded-lg border-l-4 border-red-400">
+                            <p class="font-semibold text-red-400">Millorable</p>
+                            <p class="text-sm">S'enfoca molt en la part física (hardware) i oblida l'impacte ambiental del codi i la infraestructura de núvol (cloud).</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-indigo-300 font-bold mb-3 uppercase tracking-wider text-sm">Nova Bona Pràctica</h3>
+                    <div class="bg-indigo-900/40 p-6 rounded-lg border border-indigo-500">
+                        <h4 class="font-bold text-xl mb-2">Sustainable Software Engineering</h4>
+                        <p class="text-sm leading-relaxed mb-4">Implementar pràctiques de programació eficient: optimització de consultes per reduir cicles de CPU i trànsit de xarxa, reduint directament el consum elèctric dels servidors.</p>
+                        <div class="text-xs bg-indigo-500/20 p-2 rounded inline-block">Mètrica: Mesura de petjada de carboni per línia de codi.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GESTIÓ RAEE -->
+        <section class="pb-10">
+            <div class="flex items-center mb-8">
+                <div class="bg-green-600 text-white p-2 rounded-lg mr-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>
+                </div>
+                <h2 class="text-2xl font-bold text-slate-800">Recollida de RAEE a l'Institut (RD 110/2015)</h2>
+            </div>
+
+            <div class="relative">
+                <!-- Línia connectora -->
+                <div class="hidden md:block absolute left-1/2 h-full w-1 bg-slate-200 -translate-x-1/2"></div>
+
+                <!-- Pas 1 -->
+                <div class="relative flex flex-col md:flex-row items-center mb-12">
+                    <div class="md:w-1/2 md:pr-12 text-center md:text-right">
+                        <h3 class="text-lg font-bold text-indigo-600">1. Identificació i Segregació</h3>
+                        <p class="text-sm text-slate-600">Separar els residus per categories segons l'annex III del RD: monitors, petits aparells (ratolins), i equips informàtics grans.</p>
+                    </div>
+                    <div class="z-10 bg-indigo-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold my-4 md:my-0">1</div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-slate-100 italic text-xs">
+                             ⚠️ No barrejar amb rebuig comú. Els tòners van separats.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pas 2 -->
+                <div class="relative flex flex-col md:flex-row-reverse items-center mb-12">
+                    <div class="md:w-1/2 md:pl-12 text-center md:text-left">
+                        <h3 class="text-lg font-bold text-indigo-600">2. Emmagatzematge temporal</h3>
+                        <p class="text-sm text-slate-600">Zona habilitada a l'institut amb superfície impermeable i coberta per evitar lixiviats i robatoris.</p>
+                    </div>
+                    <div class="z-10 bg-indigo-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold my-4 md:my-0">2</div>
+                    <div class="md:w-1/2 md:pr-12 text-right">
+                        <div class="inline-block p-4 bg-white rounded-lg shadow-sm">
+                            <span class="text-3xl">📦</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pas 3 -->
+                <div class="relative flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 md:pr-12 text-center md:text-right">
+                        <h3 class="text-lg font-bold text-indigo-600">3. Recollida i Transport</h3>
+                        <p class="text-sm text-slate-600">Lliurament a un gestor autoritzat o punt net. Requereix l'Arxiu Cronològic i l'etiquetatge del contenidor segons Directiva 2012/19/UE.</p>
+                    </div>
+                    <div class="z-10 bg-indigo-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold my-4 md:my-0">3</div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="bg-green-50 p-4 rounded-lg border border-green-200 flex items-center">
+                            <span class="text-xl mr-3">🚚</span>
+                            <span class="text-xs font-bold text-green-800 tracking-tighter uppercase">Transport segur i traçable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-5xl mx-auto mt-16 pt-8 border-t border-slate-200 text-center text-slate-400 text-xs">
+        <p>Infografia generada per a la Fase 2 - Pla de Sostenibilitat. Compliment RD 110/2015 i Directiva 2012/19/UE.</p>
+    </footer>
+
+</body>
+</html>
